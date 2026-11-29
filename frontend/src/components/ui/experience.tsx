@@ -47,7 +47,7 @@ const findings = [
   },
   {
     k: "The fix",
-    body: "A conjunctive activation-steering gate — a refusal direction gated on risk — applied at the integration layer. CAA, RepE, CAST and CoT/few-shot baselines were reimplemented; none are selective. Gains hold from 4B to 70B, with 80–96% helpfulness and GSM8K/MMLU capability retained.",
+    body: "A conjunctive activation-steering gate — a refusal direction gated on risk — applied at the integration layer. CAA, RepE, CAST and CoT/few-shot baselines were reimplemented; none are selective. Gains hold from 4B to 70B, with 80–96% helpfulness and GSM8K/MMLU capability retained. Evaluated on a vLLM pipeline with an LLM judge validated against human annotators and leakage-safe data splits.",
   },
 ];
 
@@ -428,7 +428,7 @@ export const Experience = () => {
                   Safety Alignment is Context-Blind: Models Detect Distress but Do Not Act on It
                 </p>
                 <p className="mt-2 font-mono text-[11px] uppercase tracking-wider text-primary">
-                  Under review · ICLR 2027
+                  Under double-blind review · major ML conference
                 </p>
               </div>
             </div>

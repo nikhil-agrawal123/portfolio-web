@@ -82,7 +82,7 @@ const timelineData = [
           mechanistic interpretability and safety alignment of large language models.
         </p>
         <ul className="list-disc list-inside text-foreground/80 text-xs md:text-sm font-normal mb-8 space-y-2">
-          <li>First-author work under review at ICLR 2027: <em>Safety Alignment is Context-Blind: Models Detect Distress but Do Not Act on It</em>.</li>
+          <li>Paper under double-blind review at a major ML conference: <em>Safety Alignment is Context-Blind: Models Detect Distress but Do Not Act on It</em>.</li>
           <li>Built TrafficSense (Gridlock), an event-driven congestion engine fusing live speed feeds, weather and a CatBoost risk model over a graph of the road network.</li>
           <li>Shipped a role-based College ERP in Java + MySQL with timed registration windows and one-click backup/restore.</li>
         </ul>
